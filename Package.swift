@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ZktfSDK",
-            url: "https://download.joinself.com/zktf-sdk-ios/ZktfSDK-0.1.0-rc.84.xcframework.zip",
-            checksum: "4778b807d0c15efdddc9979f3d7b2b23b690c7254de8e82ea8201169d9d0ece4"
+            url: "https://download.joinself.com/zktf-sdk-ios/ZktfSDK-0.1.0-rc.85.xcframework.zip",
+            checksum: "ed971b03f4d7dcb41d77482b6c2837f970a6f27ebdea31a04548ed17c6509451"
         ),
     ]
 )
